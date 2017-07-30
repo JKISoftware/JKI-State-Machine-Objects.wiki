@@ -4,4 +4,4 @@ http://jki.net/state-machine-objects
 
 To discuss this project and provide feedback, check out our discussion forum here:
 
-http://forums.jki.net/forum/64-jki-state-machine-objects/
+http://forums.ni.com/t5/JKI-State-Machine-Objects/gp-p/5064
